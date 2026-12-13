@@ -1,0 +1,353 @@
+SHA-256 (UTF-8, LF)
+D1D9A33FE033375E43FCF0C784B55E2B3CADA5E9398DAB7B22E3B0A76B94B449  Hardy/Analytic.lean
+BB23772B83CE49919402DF30081ADB8C15A7CB04BB41767A4B78EAEB0F918769  Hardy/Application.lean
+5A306FAA9AD7D17872C7D4A9A80F29D59A4CF8369D2945FC59297EF0B041B195  Hardy/Approximation.lean
+780B7435D010354536426BEFBCC17A22AC5196B68742C4A8EC127EEFCA29EAD9  Hardy/Arc.lean
+8F8017645C5E39E1DCF51F84D7DEF8383E8F026E85C5F5643C6B8F48094F8B32  Hardy/Assembly.lean
+78EFFA3D3859B29D456264035DBBB927E61E9DD4A2A6C0E8676243BBE063E969  Hardy/Atoms.lean
+168B8BDD49E5AC90975B99F653F83A73CD03F6DA3A7996E6602E7A826595A989  Hardy/Blend.lean
+06AA6E6E7DB1323B3D8828B7470E2FC8CAF471DD535A601984838B71DB1DCC59  Hardy/Calkin.lean
+DCDC9EFA9831B6D0E1DC1511BFBF02B4AFB9C9C9C79F26C6B95398E49E6836BE  Hardy/Code.lean
+BE71416CFC288B66FB6D6F32A1602C76AF7FD0BEAF31B3693D59537C0B015E98  Hardy/Collision.lean
+D8D3B51E5681BEFDFAD31584D7F15C9F077663D07BF8F1DCF30D537A49F7F2F7  Hardy/Compact.lean
+9CBFD22D3920FC5BE58C86AD65C68403ED25E40E59D34836ADDE453F778FE608  Hardy/Conclusion.lean
+FB0F97835A9A68A31085A13407D23A0EC8656F8B13EFCF321CCA6025D76D162D  Hardy/Correction.lean
+3AE911B91111E0EDCEF32D5242754119789BEB24FF095B2250BE2CEBD2AA4B26  Hardy/Curve.lean
+BABD2CB16D9707B295493B55F45FE5D84C95ACD866318C5EF0E0F0627B894EB4  Hardy/Cylinders.lean
+69B88409EB8CDC208EDEF567A6055E1DC7E20727648C5BC36134B5F0B42B5287  Hardy/Diagonal.lean
+ADCA437C45BBBFD6A8010994E4057F4CC42FF814D48C695109C2950EF9B70F68  Hardy/Digits.lean
+2FC2AEFEDD330B4E2039C040E32909FEF1B2EA8E03DC61D9B196803EB4E304BA  Hardy/Exactness.lean
+B645D30BFF813B315257FA2FD5A1C4C3FD71DB05BA17CB8E4371AFE485159F02  Hardy/FourierInput.lean
+89479E03AA44DB252F65CECD0AF3913D62CE3E8E81AAA87416C57DAA8ECA745F  Hardy/Haar.lean
+221030AA602101C45F79171EB3BF4BE385B4EEC02099A3880F6CD42065F03795  Hardy/Halfspace.lean
+16CC1D08D2DA5161ABA9A7331D48A002604CDF455B207A9EC1EA88C444920A99  Hardy/Hochschild.lean
+A724927C004BF4CD87E5C56B1F4DEA15AB9DCDC1A6AD3045112FAB1ADF7B8564  Hardy/Integrate.lean
+0548650521C1AA167E551DAE37F534E8245003FDCA70D1F78C5741E17CC05C72  Hardy/Jets.lean
+8CA5C10F07D098A9B197CCCFC714BE86F491B8B5CA7D5EBBF3FF89F12FAF3C38  Hardy/Kernels.lean
+0523AD1BC702542CE68AE8205A929E6CE4B862644E73111EC5CD2C969020C18B  Hardy/Labels.lean
+6D178F80E4886937D922DCAFC44DBEF8E724036A044F830FCA9824EB70C978A9  Hardy/Levels.lean
+FF7947132D08362E143EC90BADB28F64C1CD0965AE9D880286FC5753937FC6B2  Hardy/Main.lean
+0FA812E167C8C339B755C09EEFB94B489CBB00D0DE9845729954E395C98FBE3A  Hardy/Model.lean
+C9EA192E3E817E95150738ACC00FE595178D56390946CBD64710754D77D20FDB  Hardy/Nuclear.lean
+C6B1BF4171D224D6A9C5DEF0E441EADF5A6C02EC20A286151DB8D08150744691  Hardy/Obstruction.lean
+A5C75E1B6639197707259CE06D9D6A97BDCDFC8759BA36DD9B9A25DDD54185B2  Hardy/Order.lean
+C21C569CDD6C8B0426F1C7362ACDEAD4487EAC36DE75F072D1BD815BB3CE59BB  Hardy/Past.lean
+B326D0F56B88BEB062FC55B348F6741342F4DB44F61F899DB6C67F679D3B85E3  Hardy/Polygon.lean
+BA292FCE3B9BD02DA7DF2FD25018DF7C8FB792491B44CA9373C1CED10C727F0C  Hardy/Polynomials.lean
+71C54D5677B39E28670EAAFB1465E9BC4BEF3B6283CD8FCB2B652B0F29C25F6E  Hardy/Positive.lean
+0A801227E783C6F909ED6084C10B986081C256B766736B0B0CA57DED97EB4C70  Hardy/QuotientSlices.lean
+EB43F530E27DEE5D7333E5ECF54136CC906D62B00180A169897C5CF3C52462D7  Hardy/Radial.lean
+F254EF4A8E172B73E427307E68B366896888CEC1DE6A99B345032D6CD61326FE  Hardy/Reduction.lean
+4735635247C9BDA8D0032B359C7D415CB51C56107034C995B966EECC7127B1D3  Hardy/Scan.lean
+F14BE4BC6C6CDA919CA375CAC77CF62C73840E915C6393115337515F406938A6  Hardy/Slices.lean
+2B8E5B45C925E1C4C75BDC89F00CC76CEB0150724125DD059C2B16E7D5293FCF  Hardy/Source.lean
+7D197A05FF6B2135998710D3790E51F460B77FF7D55A850EC638045F7DB0F94C  Hardy/Spaces.lean
+1C4B2B375E32C4EAA0D7925C1A5A0CECCE4F3AD58DE79A13151D5B92982A3276  Hardy/Taylor.lean
+00926EF9B5A3322B397694C02E68BC0C78491F73460B58FE312120FBB045FA76  Hardy/Tensor.lean
+13FDC36FF69072D4F5F3CE6F2258C51D9429684BD8A84E7DB5715E7FE7E76F92  Hardy/Trace.lean
+845A963891E72C1ABCA93C57EC01A4E6D91935D560D038B285DEEDA99C746837  Hardy/TraceBound.lean
+6F7AAF71C00D34D273E3739881836751D0A2EEBEEB5BF222E208A6FA9DE26068  Hardy/TraceRealization.lean
+121DECE3FD102241413AD0AC393E80532963F33328B66194362CD0963A041324  Hardy/Transfer.lean
+A43F04D66F8A095D7954EBE5293FD1B526AF2472126D9CB09BBBD65FFCE5DCB0  Hardy/Traversal.lean
+E597EE5A4BF54F3525BD0328AFEF09F2C702B25E2187CA50FD3488430769F67A  Hardy/UniformProduct.lean
+06AF46D8E4E344755109A56BC6EC044A3BAF0CCD76D7E389F999511B8E520EBE  Hardy/UniformQuotient.lean
+91DAB0BB4B0FFAC8EE2BF2FF3BFE917B73B33A8EA927CEF6E79862B1E698E22A  Hardy/Walk.lean
+B49C2572C13E7191528103507BFC060790355BD4129DAAE0E5B15671C7A18CBE  Hardy/Windows.lean
+E3DBA8E5F3BE846CFAB6C7C04A922FDC264B4715D11C4DA099F3C4632CAB4DCF  Hardy.lean
+6DE4893CE6C8B03AE0B65628AEAB19DE6F5CA590DF2827592DFBBB22F71EF70D  Audit.lean
+08CE4DCB678A3526D5CBEB8AC2A7E5F6744FF8025598FDB83D71E57EFE91D834  lakefile.toml
+CDBFB1F64981DE2B52F77374EF50D182919E3D12A32D540FCD3FED1EC28664CD  lake-manifest.json
+582A63F8F9C5128067B688778C1051CF1464C3CA9D57B9325025C051C29B774A  lean-toolchain
+
+Transitive axiom dependencies (one row per theorem)
+Hardy.digits_bound Classical.choice propext Quot.sound
+Hardy.digits_sign Classical.choice propext Quot.sound
+Hardy.fejer_sign Classical.choice propext Quot.sound
+Hardy.peak_bound Classical.choice propext Quot.sound
+Hardy.window_step Classical.choice propext Quot.sound
+Hardy.window_sum Classical.choice propext Quot.sound
+Hardy.scalar_descent Classical.choice Hardy.distance_dual propext Quot.sound
+Hardy.tensor_map Classical.choice propext Quot.sound
+Hardy.announcement Classical.choice Hardy.compact_adjoint Hardy.compact_weak Hardy.discSplit Hardy.discUAP_bid Hardy.distance_dual Hardy.injective_compact Hardy.norming_pair propext Quot.sound
+Hardy.compress Classical.choice propext Quot.sound
+Hardy.AP.retract Classical.choice propext Quot.sound
+Hardy.UAP.retract Classical.choice propext Quot.sound
+Hardy.UAP.ap Classical.choice propext Quot.sound
+Hardy.partition_exists Classical.choice propext Quot.sound
+Hardy.Cylinder.at_coord Classical.choice propext Quot.sound
+Hardy.Cylinder.phase_mem Classical.choice propext Quot.sound
+Hardy.Cylinder.bar_mem Classical.choice propext Quot.sound
+Hardy.Cylinder.arc_mem Classical.choice propext Quot.sound
+Hardy.Cylinder.one_mem Classical.choice propext Quot.sound
+Hardy.Cylinder.mask_mem Classical.choice propext Quot.sound
+Hardy.Cylinder.phase_pos Classical.choice propext Quot.sound
+Hardy.Cylinder.pos_through Classical.choice propext Quot.sound
+Hardy.Cylinder.scale_pos Classical.choice propext Quot.sound
+Hardy.Cylinder.mul_pos Classical.choice propext Quot.sound
+Hardy.BlockFamily.exists_glue Classical.choice Hardy.vitali_series propext Quot.sound
+Hardy.BlockFamily.glue_any Classical.choice Hardy.vitali_series propext Quot.sound
+Hardy.BlockFamily.join_sum Classical.choice Hardy.vitali_series propext Quot.sound
+Hardy.BlockFamily.contract Classical.choice Hardy.vitali_series propext Quot.sound
+Hardy.BlockFamily.local_error Classical.choice Hardy.vitali_series propext Quot.sound
+Hardy.BlockFamily.positive_image Classical.choice Hardy.vitali_series propext Quot.sound
+Hardy.extract_constant Classical.choice propext Quot.sound
+Hardy.Atoms.lift_closure Classical.choice propext Quot.sound
+Hardy.Atoms.lift_positive Classical.choice propext Quot.sound
+Hardy.Atoms.product_bound Classical.choice propext Quot.sound
+Hardy.Atoms.compare_one Classical.choice propext Quot.sound
+Hardy.Atoms.compare_span Classical.choice propext Quot.sound
+Hardy.main_reduction Classical.choice Hardy.compact_adjoint Hardy.compact_weak Hardy.discSplit Hardy.discUAP_bid Hardy.distance_dual Hardy.injective_compact Hardy.norming_pair propext Quot.sound
+Hardy.peak_regular Classical.choice propext Quot.sound
+Hardy.window_regular Classical.choice propext Quot.sound
+Hardy.glue Classical.choice Hardy.vitali_series propext Quot.sound
+Hardy.glued_error Classical.choice propext Quot.sound
+Hardy.comm_factors Classical.choice propext Quot.sound
+Hardy.Representation.comm Classical.choice propext Quot.sound
+Hardy.Representation.isometry Classical.choice propext Quot.sound
+Hardy.Representation.remainder Classical.choice propext Quot.sound
+Hardy.Representation.best_lift Classical.choice propext Quot.sound
+Hardy.code_exists Classical.choice propext Quot.sound
+Hardy.tower_code Classical.choice propext Quot.sound
+Hardy.collision_indices Classical.choice propext Quot.sound
+Hardy.phase_error Classical.choice propext Quot.sound
+Hardy.make_node Classical.choice propext Quot.sound
+Hardy.factor_le Classical.choice propext Quot.sound
+Hardy.near_le Classical.choice propext Quot.sound
+Hardy.mult_le Classical.choice propext Quot.sound
+Hardy.multiplier_bounds Classical.choice propext Quot.sound
+Hardy.uniform_compact Classical.choice propext Quot.sound
+Hardy.bounded_ap Classical.choice propext Quot.sound
+Hardy.sandwich_rank Classical.choice propext Quot.sound
+Hardy.Representation.retract_id Classical.choice propext Quot.sound
+Hardy.Representation.kernel_ap Classical.choice propext Quot.sound
+Hardy.tree_class Classical.choice Hardy.binary_field Hardy.extend_limit Hardy.poly_max Hardy.uniform_separation propext Quot.sound
+Hardy.build_witness Classical.choice Hardy.compact_adjoint Hardy.compact_weak Hardy.distance_dual Hardy.extend_limit Hardy.fejer_integrals Hardy.injective_compact Hardy.liu_shen_blocks Hardy.norming_pair Hardy.vitali_series propext Quot.sound
+Hardy.unit_cycle Classical.choice Hardy.binary_field Hardy.circle_haar Hardy.compact_adjoint Hardy.compact_weak Hardy.distance_dual Hardy.extend_limit Hardy.fejer_integrals Hardy.finite_fejer Hardy.injective_compact Hardy.liu_shen_blocks Hardy.norming_pair Hardy.poly_max Hardy.uniform_quotient Hardy.vitali_series propext Quot.sound
+Hardy.no_ap Classical.choice Hardy.binary_field Hardy.circle_haar Hardy.compact_adjoint Hardy.compact_weak Hardy.distance_dual Hardy.extend_limit Hardy.fejer_integrals Hardy.finite_fejer Hardy.injective_compact Hardy.liu_shen_blocks Hardy.norming_pair Hardy.poly_max Hardy.tensor_range Hardy.uniform_quotient Hardy.vitali_series propext Quot.sound
+Hardy.calkin_obstruction Classical.choice Hardy.binary_field Hardy.circle_haar Hardy.compact_adjoint Hardy.compact_weak Hardy.distance_dual Hardy.extend_limit Hardy.fejer_integrals Hardy.finite_fejer Hardy.grothendieck_trace Hardy.injective_compact Hardy.liu_shen_blocks Hardy.norming_pair Hardy.poly_max Hardy.tensor_range Hardy.uniform_quotient Hardy.vitali_series propext Quot.sound
+Hardy.no_uap Classical.choice Hardy.binary_field Hardy.circle_haar Hardy.compact_adjoint Hardy.compact_weak Hardy.discSplit Hardy.discUAP_bid Hardy.distance_dual Hardy.extend_limit Hardy.fejer_integrals Hardy.finite_fejer Hardy.injective_compact Hardy.liu_shen_blocks Hardy.norming_pair Hardy.poly_max Hardy.tensor_range Hardy.uniform_quotient Hardy.vitali_series propext Quot.sound
+Hardy.hardy_announcement Classical.choice Hardy.binary_field Hardy.circle_haar Hardy.compact_adjoint Hardy.compact_weak Hardy.discSplit Hardy.discUAP_bid Hardy.distance_dual Hardy.extend_limit Hardy.fejer_integrals Hardy.finite_fejer Hardy.grothendieck_trace Hardy.injective_compact Hardy.liu_shen_blocks Hardy.norming_pair Hardy.poly_max Hardy.tensor_range Hardy.uniform_quotient Hardy.vitali_series propext Quot.sound
+Hardy.PositiveStep.correction Classical.choice propext Quot.sound
+Hardy.Pass.correction Classical.choice propext Quot.sound
+Hardy.Pass.eval Classical.choice propext Quot.sound
+Hardy.ProductFejer.upper Classical.choice propext Quot.sound
+Hardy.ProductFejer.sign Classical.choice propext Quot.sound
+Hardy.ProductFejer.nonneg Classical.choice propext Quot.sound
+Hardy.ProductFejer.left_bound Classical.choice Hardy.poly_max propext Quot.sound
+Hardy.ProductFejer.right_bound Classical.choice Hardy.poly_max propext Quot.sound
+Hardy.ProductFejer.gap Classical.choice propext Quot.sound
+Hardy.ProductFejer.coefficient Classical.choice propext Quot.sound
+Hardy.active_finite Classical.choice propext Quot.sound
+Hardy.Cylinder.mono Classical.choice propext Quot.sound
+Hardy.Cylinder.mul Classical.choice propext Quot.sound
+Hardy.Cylinder.closed Classical.choice propext Quot.sound
+Hardy.Cylinder.by_depth Classical.choice propext Quot.sound
+Hardy.Cylinder.paste Classical.choice propext Quot.sound
+Hardy.Cylinder.depth Classical.choice propext Quot.sound
+Hardy.on_simple Classical.choice propext Quot.sound
+Hardy.WindowTest.contractive Classical.choice propext Quot.sound
+Hardy.WindowTest.left_ideal Classical.choice propext Quot.sound
+Hardy.WindowTest.kills_rank_one Classical.choice Hardy.compact_weak propext Quot.sound
+Hardy.WindowTest.kills_span Classical.choice Hardy.compact_weak propext Quot.sound
+Hardy.WindowTest.right_ideal Classical.choice Hardy.compact_weak propext Quot.sound
+Hardy.separate Classical.choice propext Quot.sound
+Hardy.rank_add Classical.choice propext Quot.sound
+Hardy.approx_component Classical.choice propext Quot.sound
+Hardy.ap_sum Classical.choice propext Quot.sound
+Hardy.TaylorModel.equiv_ap Classical.choice Hardy.compact_adjoint propext Quot.sound
+Hardy.exact_at_middle Classical.choice Hardy.compact_adjoint propext Quot.sound
+Hardy.lemma_one Classical.choice Hardy.compact_adjoint Hardy.norming_pair Hardy.tensor_range propext Quot.sound
+Hardy.series_limit Classical.choice propext Quot.sound
+Hardy.FejerBox.short Classical.choice propext Quot.sound
+Hardy.FejerBox.parseval Classical.choice propext Quot.sound
+Hardy.FejerBox.coord Classical.choice propext Quot.sound
+Hardy.FejerBox.shift_sign Classical.choice propext Quot.sound
+Hardy.product_tori Classical.choice Hardy.circle_haar Hardy.finite_fejer propext Quot.sound
+Hardy.ProductFejer.vanish Classical.choice propext Quot.sound
+Hardy.ProductFejer.diagonal Classical.choice propext Quot.sound
+Hardy.piece_regular Classical.choice propext Quot.sound
+Hardy.FejerBox.closed Classical.choice propext Quot.sound
+Hardy.FejerBox.absent Classical.choice propext Quot.sound
+Hardy.FejerBox.support Classical.choice propext Quot.sound
+Hardy.bounded_derivation Classical.choice propext Quot.sound
+Hardy.kernel_of_outer Classical.choice propext Quot.sound
+Hardy.square_short Classical.choice propext Quot.sound
+Hardy.square_rect Classical.choice propext Quot.sound
+Hardy.on_curve Classical.choice propext Quot.sound
+Hardy.pair_short Classical.choice propext Quot.sound
+Hardy.integrated_product Classical.choice propext Quot.sound
+Hardy.FejerBox.left_curve Classical.choice propext Quot.sound
+Hardy.FejerBox.right_curve Classical.choice propext Quot.sound
+Hardy.FejerBox.formula Classical.choice propext Quot.sound
+Hardy.circle_fejer Classical.choice Hardy.extend_limit Hardy.fejer_integrals propext Quot.sound
+Hardy.dual_sup Classical.choice propext Quot.sound
+Hardy.block_orbit Classical.choice propext Quot.sound
+Hardy.jet_norm Classical.choice propext Quot.sound
+Hardy.Blocks.core Classical.choice propext Quot.sound
+Hardy.liu_shen_core Classical.choice Hardy.liu_shen_blocks propext Quot.sound
+Hardy.major_cont Classical.choice propext Quot.sound
+Hardy.localizer_exists Classical.choice Hardy.extend_limit Hardy.fejer_integrals propext Quot.sound
+Hardy.Localizer.orbit_exists Classical.choice propext Quot.sound
+Hardy.Localizer.band Classical.choice propext Quot.sound
+Hardy.Localizer.Orbit.error Classical.choice propext Quot.sound
+Hardy.Localizer.Orbit.gap Classical.choice propext Quot.sound
+Hardy.Partition.cross_bound Classical.choice propext Quot.sound
+Hardy.Partition.cross_near Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Partition.hist_self Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Partition.diagonal Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Partition.vanish Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Partition.bound Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Partition.leaf_eq Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Adapted.hist_eq Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Adapted.delta_eq Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Adapted.adapted Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.width_formula propext
+Hardy.width_rate Classical.choice propext Quot.sound
+Hardy.books Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Partition.present Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Partition.missing Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Partition.agreement Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Partition.both Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Partition.phase_le Classical.choice propext Quot.sound
+Hardy.Partition.shift_bound Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Partition.collision Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Levels.difference Classical.choice propext Quot.sound
+Hardy.Levels.limit Classical.choice propext Quot.sound
+Hardy.diagonal_limit Classical.choice propext Quot.sound
+Hardy.FourierLift.kill Classical.choice propext Quot.sound
+Hardy.FourierLift.compare Classical.choice propext Quot.sound
+Hardy.norm_one Classical.choice propext Quot.sound
+Hardy.conditional_main Classical.choice Hardy.discSplit Hardy.discUAP_bid propext Quot.sound
+Hardy.compact_left Classical.choice propext Quot.sound
+Hardy.compact_both Classical.choice Hardy.compact_adjoint propext Quot.sound
+Hardy.TaylorModel.ap_kernel Classical.choice Hardy.compact_adjoint propext Quot.sound
+Hardy.TaylorModel.has_split Classical.choice Hardy.compact_adjoint Hardy.norming_pair propext Quot.sound
+Hardy.calkin_split Classical.choice Hardy.compact_adjoint Hardy.liu_shen Hardy.norming_pair propext Quot.sound
+Hardy.Expansion.interchange Classical.choice propext Quot.sound
+Hardy.Expansion.short Classical.choice propext Quot.sound
+Hardy.Expansion.rank_value Classical.choice propext Quot.sound
+Hardy.trace_formula Classical.choice propext Quot.sound
+Hardy.trace_symm Classical.choice propext Quot.sound
+Hardy.trace_balance Classical.choice propext Quot.sound
+Hardy.Cycle.map Classical.choice propext Quot.sound
+Hardy.exact_of_AP Classical.choice propext Quot.sound
+Hardy.leibniz Classical.choice propext Quot.sound
+Hardy.deriv_mem Classical.choice propext Quot.sound
+Hardy.rank_test Classical.choice propext Quot.sound
+Hardy.distance_test Classical.choice propext Quot.sound
+Hardy.ordered Classical.choice propext Quot.sound
+Hardy.Coordinates.closedE Classical.choice propext Quot.sound
+Hardy.Coordinates.cut Classical.choice propext Quot.sound
+Hardy.Sees.mono Classical.choice propext Quot.sound
+Hardy.Sees.post Classical.choice propext Quot.sound
+Hardy.Sees.pair Classical.choice propext Quot.sound
+Hardy.Sees.matrix Classical.choice propext Quot.sound
+Hardy.Axes.before_after Classical.choice propext Quot.sound
+Hardy.Axes.leftPast Classical.choice propext Quot.sound
+Hardy.Axes.observe Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Axes.sees_label Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Axes.sees_children Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Axes.bdd Classical.choice propext Quot.sound
+Hardy.Axes.hist_mem Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Axes.twisted Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Axes.kernel_mem Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Axes.adapted Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.cis_unit Classical.choice propext Quot.sound
+Hardy.chord_bound Classical.choice propext Quot.sound
+Hardy.pi_bound Classical.choice propext Quot.sound
+Hardy.choose_cover Classical.choice propext Quot.sound
+Hardy.regular_arcs Classical.choice propext Quot.sound
+Hardy.polynomial_hol Classical.choice propext Quot.sound
+Hardy.PolyFamily.unit_pow Classical.choice propext Quot.sound
+Hardy.PolyFamily.formula Classical.choice propext Quot.sound
+Hardy.reduction_to_source Classical.choice Hardy.compact_adjoint Hardy.compact_weak Hardy.discSplit Hardy.discUAP_bid Hardy.distance_dual Hardy.extend_limit Hardy.fejer_integrals Hardy.grothendieck_trace Hardy.injective_compact Hardy.liu_shen_blocks Hardy.norming_pair Hardy.vitali_series propext Quot.sound
+Hardy.one_factor Classical.choice propext Quot.sound
+Hardy.many_factors Classical.choice propext Quot.sound
+Hardy.Axes.emb Classical.choice propext Quot.sound
+Hardy.Axes.quotient_exists Classical.choice Hardy.uniform_quotient propext Quot.sound
+Hardy.Axes.slice_exists Classical.choice propext Quot.sound
+Hardy.Axes.finite_cut Classical.choice propext Quot.sound
+Hardy.Axes.Means.kill Classical.choice propext Quot.sound
+Hardy.Axes.Means.one Classical.choice Hardy.binary_field propext Quot.sound
+Hardy.Axes.Means.mean_one Classical.choice Hardy.binary_field Hardy.extend_limit propext Quot.sound
+Hardy.radius_mem Classical.choice propext Quot.sound
+Hardy.radius_limit Classical.choice propext Quot.sound
+Hardy.LimitMean.major Classical.choice propext Quot.sound
+Hardy.CircleMeans.monomial Classical.choice propext Quot.sound
+Hardy.CircleMeans.flat Classical.choice propext Quot.sound
+Hardy.from_restriction Classical.choice Hardy.binary_field Hardy.compact_adjoint Hardy.compact_weak Hardy.discSplit Hardy.discUAP_bid Hardy.distance_dual Hardy.extend_limit Hardy.fejer_integrals Hardy.grothendieck_trace Hardy.injective_compact Hardy.liu_shen_blocks Hardy.norming_pair Hardy.uniform_quotient Hardy.vitali_series propext Quot.sound
+Hardy.Scan.invariant Classical.choice propext Quot.sound
+Hardy.Scan.bound Classical.choice propext Quot.sound
+Hardy.cost_bound Classical.choice propext Quot.sound
+Hardy.label_capacity Classical.choice propext Quot.sound
+Hardy.matched Classical.choice propext Quot.sound
+Hardy.SourceTensor.on_atom Classical.choice propext Quot.sound
+Hardy.SourceTensor.readback_mem Classical.choice propext Quot.sound
+Hardy.SourceTensor.pull_short Classical.choice Hardy.vitali_series propext Quot.sound
+Hardy.SourceTensor.lift_simple Classical.choice Hardy.vitali_series propext Quot.sound
+Hardy.Pairings.tail Classical.choice propext Quot.sound
+Hardy.Pairings.fejer Classical.choice propext Quot.sound
+Hardy.harmonic Classical.choice propext Quot.sound
+Hardy.disc_corollary Classical.choice Hardy.discSplit Hardy.discUAP_bid propext Quot.sound
+Hardy.Probe.annihilate Classical.choice propext Quot.sound
+Hardy.Probe.orbit Classical.choice propext Quot.sound
+Hardy.Probe.test_bound Classical.choice propext Quot.sound
+Hardy.Probe.test_zero Classical.choice propext Quot.sound
+Hardy.Probe.window_transfer Classical.choice propext Quot.sound
+Hardy.choose_degrees Classical.choice propext Quot.sound
+Hardy.in_uclose Classical.choice propext Quot.sound
+Hardy.uclose_closed Classical.choice propext Quot.sound
+Hardy.elementary_slice Classical.choice propext Quot.sound
+Hardy.boundary_inclusion Classical.choice propext Quot.sound
+Hardy.TraceData.cocycle Classical.choice propext Quot.sound
+Hardy.trace_criterion Classical.choice propext Quot.sound
+Hardy.Expansion.majorant Classical.choice propext Quot.sound
+Hardy.Expansion.op_bound Classical.choice propext Quot.sound
+Hardy.trace_bound Classical.choice propext Quot.sound
+Hardy.trace_add_right Classical.choice propext Quot.sound
+Hardy.trace_smul_right Classical.choice propext Quot.sound
+Hardy.NuclearDual.pull Classical.choice propext Quot.sound
+Hardy.vanishing_product Classical.choice propext Quot.sound
+Hardy.trace_forward Classical.choice Hardy.grothendieck_trace propext Quot.sound
+Hardy.trace_reverse Classical.choice Hardy.grothendieck_trace Hardy.norming_pair propext Quot.sound
+Hardy.concrete_trace_criterion Classical.choice Hardy.grothendieck_trace Hardy.norming_pair propext Quot.sound
+Hardy.concrete_cocycle Classical.choice propext Quot.sound
+Hardy.obstruction Classical.choice Hardy.discSplit Hardy.discUAP_bid propext Quot.sound
+Hardy.rate_bounds Classical.choice propext Quot.sound
+Hardy.ScanData.one_visit Classical.choice propext Quot.sound
+Hardy.ScanData.traverse Classical.choice propext Quot.sound
+Hardy.Vertices.mean_bound Classical.choice propext Quot.sound
+Hardy.Vertices.mean_diag Classical.choice propext Quot.sound
+Hardy.Vertices.mean_kill Classical.choice propext Quot.sound
+Hardy.Vertices.diff_mem Classical.choice propext Quot.sound
+Hardy.Vertices.layer_mem Classical.choice propext Quot.sound
+Hardy.Vertices.mean_step Classical.choice propext Quot.sound
+Hardy.Vertices.output Classical.choice propext Quot.sound
+Hardy.rect_mem Classical.choice propext Quot.sound
+Hardy.box_closed Classical.choice propext Quot.sound
+Hardy.box_le Classical.choice propext Quot.sound
+Hardy.box_mono Classical.choice propext Quot.sound
+Hardy.box_bound Classical.choice propext Quot.sound
+Hardy.closed_pre_mul Classical.choice propext Quot.sound
+Hardy.box_mul Classical.choice propext Quot.sound
+Hardy.box_rows Classical.choice propext Quot.sound
+Hardy.normalize_function Classical.choice propext Quot.sound
+Hardy.pure_dense Classical.choice propext Quot.sound
+Hardy.vanishing_on_closure Classical.choice propext Quot.sound
+Hardy.UniformQuotient.limit_form Classical.choice Hardy.extend_limit propext Quot.sound
+Hardy.Local.bound Classical.choice propext Quot.sound
+Hardy.leaf_change Classical.choice propext Quot.sound
+Hardy.join_change Classical.choice propext Quot.sound
+Hardy.budget_le Classical.choice propext Quot.sound
+Hardy.scan_tree Classical.choice propext Quot.sound
+Hardy.tree_bound Classical.choice propext Quot.sound
+Hardy.scale_pos Classical.choice propext Quot.sound
+Hardy.scale_le Classical.choice propext Quot.sound
+Hardy.scale_zero Classical.choice propext Quot.sound
+Hardy.eps_pos Classical.choice propext Quot.sound
+Hardy.eps_succ Classical.choice propext Quot.sound
+Hardy.eps_le Classical.choice propext Quot.sound
+Hardy.chord Classical.choice propext Quot.sound
+Hardy.peak_den Classical.choice propext Quot.sound
+Hardy.window_peak Classical.choice propext Quot.sound
+Hardy.window_budget Classical.choice propext Quot.sound

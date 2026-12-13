@@ -1,0 +1,8 @@
+.lake/
+.vscode/
+*.pdf
+*.tex
+*.zip
+*.log
+*.olean
+*.ilean
