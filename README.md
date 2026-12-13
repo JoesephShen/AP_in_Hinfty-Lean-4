@@ -1,5 +1,7 @@
 # AP in H∞ — Lean 4 proof audit
 
+[**A cohomological obstruction to AP in H∞** (PDF)](AP_in_H%E2%88%9E.pdf)
+
 The main result is the failure of the approximation property for bounded holomorphic functions on the unit disc. The failure of the uniform approximation property for the disc algebra follows as a corollary.
 
 Start with [Conclusion.lean](Hardy/Conclusion.lean).
